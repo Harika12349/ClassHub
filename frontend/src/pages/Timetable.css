@@ -1,0 +1,238 @@
+
+.timetable-page {
+  padding: 25px 0;
+  color: #25283a;
+}
+
+.timetable-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.timetable-heading h2 {
+  font-size: 30px;
+  margin: 9px 0;
+}
+
+.timetable-heading p {
+  color: #85899b;
+  font-size: 14px;
+}
+
+.timetable-icon {
+  background: #eeeaff;
+  color: #7358d8;
+  padding: 17px;
+  border-radius: 18px;
+}
+
+.timetable-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 17px;
+  background: white;
+  border: 1px solid #ececf2;
+  border-radius: 14px;
+}
+
+.timetable-info div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #777d90;
+  font-size: 13px;
+}
+
+.timetable-info svg {
+  color: #7358d8;
+}
+
+.timetable-info strong {
+  color: #25283a;
+}
+
+.effective-date {
+  margin: 15px 0;
+  color: #7358d8;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.official-timetable {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #e8e8ef;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(30, 35, 70, 0.05);
+}
+
+.official-timetable table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.official-timetable th,
+.official-timetable td {
+  border: 1px solid #e9e9ef;
+  text-align: center;
+  padding: 10px 7px;
+}
+
+.official-timetable thead th {
+  background: #f4f1ff;
+  color: #6551ad;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.official-timetable thead th small {
+  display: block;
+  color: #85809b;
+  font-size: 10px;
+  font-weight: 500;
+  margin-top: 7px;
+}
+
+.official-timetable tbody th {
+  background: #f8f7fc;
+  color: #51438c;
+  font-size: 12px;
+  width: 65px;
+}
+
+.official-timetable tbody td {
+  min-width: 105px;
+  background: white;
+}
+
+.subject-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-height: 65px;
+  justify-content: center;
+}
+
+.subject-cell strong {
+  font-size: 13px;
+  color: #42347f;
+}
+
+.subject-cell span {
+  font-size: 11px;
+  color: #555b6e;
+  line-height: 1.4;
+}
+
+.subject-cell small {
+  font-size: 9px;
+  color: #9296a5;
+  line-height: 1.4;
+}
+
+.break-heading,
+.break-cell {
+  background: #fff3e5 !important;
+  color: #b66b26 !important;
+}
+
+.lunch-heading,
+.lunch-cell {
+  background: #eaf3ff !important;
+  color: #3976bb !important;
+}
+
+.break-cell,
+.lunch-cell {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.timetable-note {
+  margin: 12px 0 30px;
+  color: #85899b;
+  font-size: 12px;
+}
+
+.subject-directory {
+  background: white;
+  border: 1px solid #ececf2;
+  border-radius: 17px;
+  padding: 22px;
+}
+
+.subject-directory-heading {
+  margin-bottom: 15px;
+}
+
+.subject-directory-heading h2 {
+  margin: 8px 0;
+  font-size: 22px;
+}
+
+.subject-directory-heading p {
+  font-size: 13px;
+  color: #85899b;
+}
+
+.faculty-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 15px 5px;
+  border-bottom: 1px solid #f0f0f4;
+}
+
+.faculty-row:last-child {
+  border-bottom: none;
+}
+
+.faculty-code {
+  min-width: 75px;
+  text-align: center;
+  padding: 9px 7px;
+  border-radius: 9px;
+  background: #f0edff;
+  color: #6954bb;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.faculty-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.faculty-details strong {
+  font-size: 13px;
+}
+
+.faculty-details span {
+  font-size: 11px;
+  color: #85899b;
+}
+
+@media (max-width: 700px) {
+  .timetable-heading h2 {
+    font-size: 24px;
+  }
+
+  .timetable-info {
+    gap: 14px;
+  }
+
+  .subject-directory {
+    padding: 15px;
+  }
+
+  .faculty-row {
+    gap: 10px;
+  }
+}
